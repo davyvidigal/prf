@@ -1,0 +1,1 @@
+Envie todo o conteúdo deste ZIP para a raiz do repositório, incluindo materiais e .nojekyll. Em Settings > Pages selecione a branch e / (root). Os PDFs locais têm links de leitura e download. Provas anteriores continuam externas e exigem internet.
