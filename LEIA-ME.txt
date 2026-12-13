@@ -1,1 +1,1 @@
-Envie todo o conteúdo deste ZIP para a raiz do repositório, incluindo materiais e .nojekyll. Em Settings > Pages selecione a branch e / (root). Os PDFs locais têm links de leitura e download. Provas anteriores continuam externas e exigem internet.
+Envie index.html, app.js, style.css e .nojekyll para a raiz do GitHub Pages. As 14 apostilas e o guia estão incorporados ao app.js; a pasta materiais é opcional. Provas anteriores continuam externas. Atualize com Ctrl+F5 após a publicação.
